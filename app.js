@@ -15,7 +15,8 @@ connectDB();
 app.use(express.json());
 
 app.get('/', (req, res) => {
-	res.send('Hello World!!');
+	// res.send('Hello World!!');
+	res.redirect('/contacts');
 });
 
 app.use(methodOverride('_method'));
